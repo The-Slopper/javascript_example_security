@@ -1,7 +1,7 @@
 {
   "name": "javascript-example-security",
   "version": "1.0.0",
-  "description": "Componente de seguranca: autenticacao, autorizacao e validacao de entrada.",
+  "description": "Security component: authentication, authorization, and input validation.",
   "author": "Engineering Team <engineering@example.com>",
   "license": "MIT",
   "private": true,
